@@ -36,14 +36,14 @@ export default function Home() {
       <section className="relative py-20 px-4 sm:px-6 lg:px-8 gradient-bg overflow-hidden">
         {/* Animated background elements */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute top-20 left-10 w-72 h-72 bg-cyan-400/20 dark:bg-cyan-400/10 rounded-full mix-blend-multiply filter blur-3xl animate-pulse-soft"></div>
-          <div className="absolute top-40 right-10 w-72 h-72 bg-emerald-400/20 dark:bg-emerald-400/10 rounded-full mix-blend-multiply filter blur-3xl animate-pulse-soft" style={{ animationDelay: '2s' }}></div>
-          <div className="absolute -bottom-20 left-1/2 w-72 h-72 bg-purple-400/20 dark:bg-purple-400/10 rounded-full mix-blend-multiply filter blur-3xl animate-pulse-soft" style={{ animationDelay: '4s' }}></div>
+          <div className="absolute top-20 left-10 w-72 h-72 bg-cyan-500/10 rounded-full mix-blend-screen filter blur-3xl animate-pulse-soft"></div>
+          <div className="absolute top-40 right-10 w-72 h-72 bg-emerald-500/10 rounded-full mix-blend-screen filter blur-3xl animate-pulse-soft" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute -bottom-20 left-1/2 w-72 h-72 bg-teal-500/10 rounded-full mix-blend-screen filter blur-3xl animate-pulse-soft" style={{ animationDelay: '4s' }}></div>
         </div>
 
         <div className="relative z-10 max-w-5xl mx-auto text-center">
           <div className="inline-block mb-6 animate-slide-up">
-            <div className="px-4 py-2 rounded-full glass border border-cyan-500/30 dark:border-cyan-500/20">
+            <div className="px-4 py-2 rounded-full bg-slate-800/60 backdrop-blur-sm border border-cyan-500/30">
               <span className="text-sm font-semibold gradient-text">Global Biodiversity Platform</span>
             </div>
           </div>
@@ -52,20 +52,20 @@ export default function Home() {
             Protect Our Planet
           </h1>
 
-          <p className="text-lg sm:text-xl text-foreground/70 mb-10 max-w-2xl mx-auto animate-slide-up text-balance" style={{ animationDelay: '0.2s' }}>
+          <p className="text-lg sm:text-xl text-slate-300 mb-10 max-w-2xl mx-auto animate-slide-up text-balance" style={{ animationDelay: '0.2s' }}>
             Track, analyze, and understand global biodiversity in real-time. Join millions protecting Earth's most precious ecosystems and species.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up" style={{ animationDelay: '0.3s' }}>
             <Link
               href="/animals"
-              className="px-8 py-4 bg-gradient-to-r from-cyan-500 to-emerald-500 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-cyan-500/50 smooth-transition flex items-center justify-center gap-2 group"
+              className="px-8 py-4 bg-gradient-to-r from-cyan-500 to-emerald-500 text-slate-950 rounded-lg font-semibold hover:shadow-lg hover:shadow-cyan-500/30 smooth-transition flex items-center justify-center gap-2 group"
             >
               Explore Species <ArrowRight className="w-5 h-5 group-hover:translate-x-1 smooth-transition" />
             </Link>
             <Link
               href="/hotspots"
-              className="px-8 py-4 glass rounded-lg font-semibold hover:bg-muted smooth-transition"
+              className="px-8 py-4 glass rounded-lg font-semibold text-slate-200 hover:bg-slate-700/50 smooth-transition"
             >
               View Hotspots
             </Link>
@@ -85,8 +85,8 @@ export default function Home() {
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <div className="flex justify-center mb-4 group-hover:scale-110 smooth-transition">
-                  <div className="p-3 rounded-lg bg-gradient-to-br from-cyan-500/20 to-emerald-500/20">
-                    <Icon className="w-6 h-6 text-cyan-500 dark:text-cyan-400" />
+                  <div className="p-3 rounded-lg bg-cyan-500/10 border border-cyan-500/20">
+                    <Icon className="w-6 h-6 text-cyan-400" />
                   </div>
                 </div>
                 <p className="text-sm text-muted-foreground mb-2">{stat.label}</p>
@@ -98,7 +98,7 @@ export default function Home() {
       </section>
 
       {/* Features Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-muted/30 dark:bg-muted/10">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-slate-900/50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold mb-4">Powerful Tools for Conservation</h2>
@@ -114,8 +114,8 @@ export default function Home() {
                 className="glass rounded-xl p-8 hover:shadow-lg smooth-transition group animate-slide-up"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-cyan-500/20 to-emerald-500/20 flex items-center justify-center mb-4 group-hover:scale-110 smooth-transition">
-                  <div className="w-6 h-6 bg-gradient-to-r from-cyan-500 to-emerald-500 rounded-full opacity-75"></div>
+                <div className="w-12 h-12 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center mb-4 group-hover:scale-110 smooth-transition">
+                  <div className="w-6 h-6 bg-gradient-to-r from-cyan-400 to-emerald-400 rounded-full opacity-75"></div>
                 </div>
                 <h3 className="text-xl font-semibold mb-3">{feature.title}</h3>
                 <p className="text-muted-foreground">{feature.description}</p>
@@ -151,7 +151,7 @@ export default function Home() {
               },
             ].map((item, index) => (
               <div key={index} className="glass rounded-xl p-8 hover:shadow-lg smooth-transition">
-                <h3 className="text-lg font-semibold mb-3 text-cyan-500 dark:text-cyan-400">{item.title}</h3>
+                <h3 className="text-lg font-semibold mb-3 text-cyan-400">{item.title}</h3>
                 <p className="text-muted-foreground">{item.description}</p>
               </div>
             ))}
@@ -160,7 +160,7 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-muted/30 dark:bg-muted/10">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-slate-900/50">
         <div className="max-w-4xl mx-auto glass rounded-2xl p-12 text-center">
           <h2 className="text-4xl font-bold mb-4">Ready to Make a Difference?</h2>
           <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
@@ -168,7 +168,7 @@ export default function Home() {
           </p>
           <Link
             href="/animals"
-            className="inline-block px-8 py-4 bg-gradient-to-r from-cyan-500 to-emerald-500 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-cyan-500/50 smooth-transition"
+            className="inline-block px-8 py-4 bg-gradient-to-r from-cyan-500 to-emerald-500 text-slate-950 rounded-lg font-semibold hover:shadow-lg hover:shadow-cyan-500/30 smooth-transition"
           >
             Get Started Now
           </Link>
