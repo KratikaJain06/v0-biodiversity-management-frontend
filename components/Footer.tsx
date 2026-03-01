@@ -5,14 +5,14 @@ export default function Footer() {
   const currentYear = new Date().getFullYear()
 
   return (
-    <footer className="border-t border-border/10 bg-muted/30 dark:bg-muted/10">
+    <footer className="border-t border-slate-700/30 bg-slate-900/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <div className="p-2 bg-gradient-to-br from-cyan-400 to-emerald-400 rounded-lg">
-                <Leaf className="w-5 h-5 text-slate-900" />
+                <Leaf className="w-5 h-5 text-slate-950" />
               </div>
               <span className="font-bold gradient-text">BioDiversity</span>
             </div>
@@ -55,7 +55,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom */}
-        <div className="border-t border-border/10 pt-8">
+        <div className="border-t border-slate-700/30 pt-8">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
             <p>&copy; {currentYear} Global Biodiversity Platform. All rights reserved.</p>
             <div className="flex gap-6">

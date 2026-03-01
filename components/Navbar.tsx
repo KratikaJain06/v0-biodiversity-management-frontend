@@ -35,13 +35,13 @@ export default function Navbar() {
   ]
 
   return (
-    <nav className="sticky top-0 z-50 glass border-b border-cyan-500/10 dark:border-cyan-500/20">
+    <nav className="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-700/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
-            <div className="p-2 bg-gradient-to-br from-cyan-400 to-emerald-400 rounded-lg group-hover:shadow-lg group-hover:shadow-cyan-400/50 smooth-transition">
-              <Leaf className="w-6 h-6 text-slate-900" />
+            <div className="p-2 bg-gradient-to-br from-cyan-400 to-emerald-400 rounded-lg group-hover:shadow-lg group-hover:shadow-cyan-400/30 smooth-transition">
+              <Leaf className="w-6 h-6 text-slate-950" />
             </div>
             <span className="font-bold text-lg gradient-text">
               BioDiversity
@@ -54,7 +54,7 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-foreground/70 hover:text-foreground hover:gradient-text smooth-transition"
+                className="text-sm font-medium text-slate-400 hover:text-slate-100 smooth-transition"
               >
                 {link.label}
               </Link>
@@ -66,7 +66,7 @@ export default function Navbar() {
             {mounted && (
               <button
                 onClick={toggleTheme}
-                className="p-2 rounded-lg bg-muted/50 hover:bg-muted smooth-transition"
+                className="p-2 rounded-lg bg-slate-800/50 hover:bg-slate-700/50 smooth-transition"
                 aria-label="Toggle theme"
               >
                 {isDark ? (
